@@ -1,49 +1,49 @@
 {
   "personal": {
-    "firstName": "Your",
-    "lastName": "Name",
-    "fullName": "Your Name",
-    "title": "Your Role",
+    "firstName": "Shirleen",
+    "lastName": "Birech",
+    "fullName": "Shirleen Birech",
+    "title": "Computer Science Graduate | Cyber Security Engineer",
     "jobTitle": "Your Job Title",
-    "email": "your.email@example.com",
+    "email": "birechss@gmail.com",
     "greeting": "Hi, my name is",
     "description": {
-      "intro": "I build digital products using",
-      "main": "modern technologies with real-world experience",
+      "intro": "I build pratical projects across",
+      "main": "and AI including Android Applications, full-stack systems, agentic AI tools for data analysis and automation, and more.",
       "highlightedTech": {
-        "primary": "Your Primary Skill",
-        "secondary": "Your Secondary Skill"
+        "primary": "Software Development",
+        "secondary": "Cyber Security"
       }
     }
   },
   "about": {
     "paragraphs": [
-      "Short introduction about yourself and your experience (e.g. years of experience, type of work).",
-      "Describe your main technical strengths, tools, or frameworks you enjoy working with.",
-      "Mention what kind of problems you like solving or what makes you unique as a developer."
+      "I am a Computer Science graduate currently pursuing an MSc in Cyber Security Engineering, with a portfolio built around practical software, security, and AI projects. My work includes Android development, full-stack web applications, agentic AI tools for data analysis, and solutions focused on vulnerability detection.",
+    "I work across technologies including Python, Java, JavaScript, React, Django, SQL, and modern development tools, with a strong interest in building systems that are clean, usable, and technically sound. I enjoy taking projects from concept to implementation and turning ideas into working solutions.",
+    "The problems I am most drawn to are those that require both technical depth and structured thinking, especially where software engineering, security, and intelligent systems overlap. I aim to build projects that are practical, well designed, and relevant to real user or organisational needs."
     ],
     "stats": [
-      {
-        "icon": "Smartphone",
-        "label": "Skill Area 1",
-        "sublabel": "Short description"
-      },
-      {
-        "icon": "Server",
-        "label": "Skill Area 2",
-        "sublabel": "Short description"
-      },
-      {
-        "icon": "Code",
-        "label": "Skill Area 3",
-        "sublabel": "Short description"
-      },
-      {
-        "icon": "Zap",
-        "label": "Skill Area 4",
-        "sublabel": "Short description"
-      }
-    ]
+  {
+    "icon": "Smartphone",
+    "label": "Mobile Development",
+    "sublabel": "Android apps and user-focused solutions"
+  },
+  {
+    "icon": "Server",
+    "label": "Backend Systems",
+    "sublabel": "APIs, databases, and system logic"
+  },
+  {
+    "icon": "Code",
+    "label": "Software Engineering",
+    "sublabel": "Full-stack projects and clean implementation"
+  },
+  {
+    "icon": "Zap",
+    "label": "Security & AI",
+    "sublabel": "Data analysis and vulnerability detection"
+  }
+]
   },
   "projects": {
     "heading": "Featured Projects",
@@ -52,19 +52,19 @@
   "contact": {
     "heading": "Get In Touch",
     "subheading": "Have a project, idea, or opportunity? Feel free to reach out.",
-    "email": "your.email@example.com",
+    "email": "birechss@gmail.com",
     "emailButtonText": "Email Me",
     "socialLinks": [
       {
         "name": "LinkedIn",
         "icon": "Linkedin",
-        "url": "https://linkedin.com/in/yourusername",
+        "url": "https://linkedin.com/in/shirleen-birech",
         "color": "hover:text-blue-500"
       },
       {
         "name": "GitHub",
         "icon": "Github",
-        "url": "https://github.com/yourusername",
+        "url": "https://github.com/shirleenbirech-ops",
         "color": "hover:text-purple-500"
       }
     ]
